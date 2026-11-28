@@ -147,7 +147,7 @@ A run counts as converged when the sensor ends within **5 m** of the source. *d/
 
 ## Running the code
 
-**Requirements:** MATLAB with the **Optimization Toolbox**, which provides `fmincon` for the MLE step.
+**Requirements:** MATLAB with the [**Optimization Toolbox**](https://www.mathworks.com/products/optimization.html), which provides `fmincon` for the MLE step.
 
 ```matlab
 cd code
