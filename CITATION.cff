@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Which information metric is the best, CRLB, FIM or EMGR for optimal mobile sensing of a diffusing source?"
+authors:
+  - family-names: Giri
+    given-names: Sachin
+  - family-names: Hollenbeck
+    given-names: Derek
+  - family-names: Chen
+    given-names: YangQuan
+preferred-citation:
+  type: conference-paper
+  title: "Which information metric is the best, CRLB, FIM or EMGR for optimal mobile sensing of a diffusing source?"
+  authors:
+    - family-names: Giri
+      given-names: Sachin
+    - family-names: Hollenbeck
+      given-names: Derek
+    - family-names: Chen
+      given-names: YangQuan
+  collection-title: "2025 American Control Conference (ACC)"
+  publisher:
+    name: IEEE
+  start: 5166
+  end: 5171
+  year: 2025
+  doi: "10.23919/ACC63710.2025.11107839"
